@@ -1,0 +1,354 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b1220;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.topbar {
+  background: #111c30;
+  padding: 18px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #27364d;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  font-size: 35px;
+}
+
+.brand h1 {
+  font-size: 17px;
+  color: #f5c65c;
+  letter-spacing: 1px;
+}
+
+.brand small {
+  color: #9baac0;
+  font-size: 11px;
+}
+
+.player-level {
+  background: #263550;
+  padding: 10px 14px;
+  border-radius: 20px;
+  color: #f5c65c;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.game-container {
+  width: 92%;
+  max-width: 850px;
+  margin: 25px auto;
+}
+
+.welcome {
+  padding: 25px 0;
+}
+
+.eyebrow {
+  color: #f5c65c;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.welcome h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.welcome p:last-child {
+  color: #a6b4c9;
+  font-size: 14px;
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #243c60, #14233c);
+  border: 1px solid #405577;
+  border-radius: 18px;
+  padding: 25px;
+  margin: 15px 0;
+}
+
+.balance-heading {
+  display: flex;
+  justify-content: space-between;
+  color: #c5d1e0;
+  font-size: 12px;
+}
+
+.balance-heading span:last-child {
+  font-size: 25px;
+}
+
+.balance-card h2 {
+  color: #f5c65c;
+  font-size: 35px;
+  margin: 15px 0 25px;
+}
+
+.balance-card h2 small {
+  font-size: 13px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  color: #c4d0e1;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.progress-bar {
+  background: #0b1629;
+  height: 9px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#xp-bar {
+  width: 0%;
+  height: 100%;
+  background: #f5c65c;
+  transition: width 0.4s;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 20px 0 30px;
+}
+
+.stat-card {
+  background: #16243a;
+  border: 1px solid #283a54;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.stat-card span {
+  font-size: 25px;
+}
+
+.stat-card p {
+  color: #a8b7ca;
+  font-size: 12px;
+  margin: 10px 0;
+}
+
+.stat-card h3 {
+  font-size: 23px;
+  color: #f5c65c;
+}
+
+.section {
+  margin: 30px 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section h2 {
+  font-size: 19px;
+}
+
+.section-heading span {
+  font-size: 25px;
+}
+
+.business-list {
+  display: grid;
+  gap: 13px;
+}
+
+.business-card {
+  background: #16243a;
+  border: 1px solid #293b55;
+  border-radius: 14px;
+  padding: 17px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.business-icon {
+  width: 48px;
+  height: 48px;
+  background: #243750;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  flex-shrink: 0;
+}
+
+.business-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.business-details h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.business-details p {
+  color: #f5c65c;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.business-details small {
+  color: #91a3ba;
+  font-size: 10px;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.business-card button {
+  background: #f5c65c;
+  color: #172236;
+  padding: 10px 13px;
+  border-radius: 8px;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+button:disabled {
+  background: #39485c;
+  color: #aab5c4;
+  cursor: not-allowed;
+}
+
+.action-section {
+  background: #16243a;
+  border: 1px solid #293b55;
+  padding: 22px;
+  border-radius: 16px;
+  text-align: center;
+  margin: 30px 0;
+}
+
+.action-section h2 {
+  font-size: 19px;
+}
+
+.action-section p {
+  color: #9baec5;
+  font-size: 12px;
+  margin: 12px 0 18px;
+}
+
+.collect-button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(90deg, #e9ae35, #ffdc7b);
+  color: #19243a;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+#achievements {
+  background: #16243a;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #293b55;
+  margin-top: 15px;
+}
+
+.empty-message {
+  color: #91a3ba;
+  font-size: 13px;
+}
+
+.achievement-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #293b55;
+  color: #f5c65c;
+  font-size: 13px;
+}
+
+.reset-button {
+  background: transparent;
+  color: #f28b8b;
+  border: 1px solid #713f4a;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #111c30;
+  color: #f5c65c;
+  font-size: 12px;
+}
+
+footer small {
+  display: block;
+  color: #8293aa;
+  margin-top: 7px;
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    padding: 15px 4%;
+  }
+
+  .brand h1 {
+    font-size: 14px;
+  }
+
+  .welcome h2 {
+    font-size: 25px;
+  }
+
+  .balance-card h2 {
+    font-size: 29px;
+  }
+
+  .business-card {
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .business-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 21px;
+  }
+
+  .business-card button {
+    padding: 9px;
+    font-size: 11px;
+  }
+}
